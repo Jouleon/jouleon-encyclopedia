@@ -32,7 +32,7 @@ If a state misses the limit, the step is repeated with a shorter length. If all 
 
 **Special cases**
 
-- **Circuits without switches**, whose sources are constant or sine-shaped, use a method of fourth order (SDIRK4) where the error limits the step. It needs far fewer steps for a high accuracy.
+- **Circuits without switches and without non-linear L or C**, whose sources are constant or sine-shaped, use a method of fourth order (SDIRK4) where the error limits the step. It needs far fewer steps for a high accuracy.
 - **Inductors without a conducting path**, for example a transformer winding while its diode blocks, would make the trapezoidal rule oscillate from step to step. There the backward Euler method is used, which damps this.
 - **Real switching edges** with their MOSFET models use TR-BDF2, see [real switching edges](switching-edges.md).
 - **Magnetic fields over time** use the backward Euler method, see [magnetic field over time](field-transient.md).

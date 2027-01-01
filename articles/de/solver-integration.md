@@ -32,7 +32,7 @@ Fehler ≈ h³/12 · |x‴|  ≤  abs_tol + rel_tol · max|x|
 
 **Sonderfälle**
 
-- **Schaltungen ohne Schalter**, deren Quellen konstant oder sinusförmig sind, nutzen ein Verfahren vierter Ordnung (SDIRK4), wo der Fehler den Schritt begrenzt. Es braucht für hohe Genauigkeit viel weniger Schritte.
+- **Schaltungen ohne Schalter und ohne nichtlineare L oder C**, deren Quellen konstant oder sinusförmig sind, nutzen ein Verfahren vierter Ordnung (SDIRK4), wo der Fehler den Schritt begrenzt. Es braucht für hohe Genauigkeit viel weniger Schritte.
 - **Spulen ohne leitenden Weg**, zum Beispiel eine Transformatorwicklung, deren Diode sperrt, würden die Trapezregel von Schritt zu Schritt schwingen lassen. Dort gilt das rückwärtige Euler-Verfahren, das dies dämpft.
 - **Reale Schaltflanken** mit ihren MOSFET-Modellen nutzen TR-BDF2, siehe [reale Schaltflanken](switching-edges.md).
 - **Magnetfelder über der Zeit** nutzen das rückwärtige Euler-Verfahren, siehe [Magnetfeld über der Zeit](field-transient.md).
