@@ -21,7 +21,7 @@ differential mode:  L_dm · C_x = 1 / (2π · f_c,dm)²
 
 C_y is limited by the leakage current at the mains frequency. The leakage inductance of the choke counts for the differential mode.
 
-**Choke.** Its permeability falls with the frequency and gets a lossy part. Jouleon uses the measured curves µ' and µ'':
+**Choke.** Its permeability falls with the frequency and gets a lossy part. Jouleon uses the curves µ' and µ'' of the chosen material; the built-in ones are illustrative examples:
 
 ```
 Z = ω · L · (µ'' + j·µ') / µ_i

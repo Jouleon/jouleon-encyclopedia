@@ -21,7 +21,7 @@ differential mode:  L_dm · C_x = 1 / (2π · f_c,dm)²
 
 C_y ist durch den Ableitstrom bei Netzfrequenz begrenzt. Die Streuinduktivität der Drossel zählt für den Gegentakt mit.
 
-**Drossel.** Ihre Permeabilität fällt mit der Frequenz und bekommt einen verlustbehafteten Anteil. Jouleon nutzt die gemessenen Kurven µ' und µ'':
+**Drossel.** Ihre Permeabilität fällt mit der Frequenz und bekommt einen verlustbehafteten Anteil. Jouleon nutzt die Kurven µ' und µ'' des gewählten Materials; die eingebauten sind Beispielwerte:
 
 ```
 Z = ω · L · (µ'' + j·µ') / µ_i
