@@ -14,7 +14,7 @@ Measures of how well a result fulfils its own equations: the residual, the energ
 P_residual = P_sources − P_dissipated − ΔE_stored / T
 ```
 
-It should be very small compared with the losses. The calculation details of a simulated run show it.
+It should be very small compared with the losses. The calculation details of a simulated run show it. The mean power of an element is its energy in this window divided by T.
 
 **Steady state.** The residual is the largest difference between the beginning and the end of a period, relative to the value itself but at least to 1 V or 1 A. By default it must be below 0.000000001, and the losses of two periods in a row may differ by at most one millionth.
 

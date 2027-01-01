@@ -14,7 +14,7 @@ Maße dafür, wie gut ein Ergebnis seine eigenen Gleichungen erfüllt: das Resid
 P_residual = P_sources − P_dissipated − ΔE_stored / T
 ```
 
-Es sollte gegenüber den Verlusten sehr klein sein. Die Rechendetails eines simulierten Laufs zeigen es an.
+Es sollte gegenüber den Verlusten sehr klein sein. Die Rechendetails eines simulierten Laufs zeigen es an. Die mittlere Leistung eines Elements ist seine Energie in diesem Fenster geteilt durch T.
 
 **Eingeschwungener Zustand.** Das Residuum ist der größte Unterschied zwischen Anfang und Ende einer Periode, bezogen auf den Wert selbst, aber mindestens auf 1 V oder 1 A. Voreingestellt muss es unter 0,000000001 liegen, und die Verluste zweier aufeinanderfolgender Perioden dürfen sich höchstens um ein Millionstel unterscheiden.
 
