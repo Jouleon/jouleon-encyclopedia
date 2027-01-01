@@ -24,7 +24,7 @@ P_sw = (Σ E_on + Σ E_off + Σ E_rec) / T
 
 The energies are scaled from the data sheet, see [switching energies](switching-energy.md). A turn-on while the antiparallel diode conducts happens at zero voltage and costs nothing. If C_oss is given, the charge that the diode carried in the dead time shows whether the node would have swung completely.
 
-With a thermal network the on-state values follow the junction temperature, and the circuit is simulated again until both agree, see [junction temperature](junction-temperature.md).
+With a thermal network the on-state values follow the junction temperature. The desktop application simulates the circuit again until both agree, the Android app only evaluates the losses again, see [junction temperature](junction-temperature.md).
 
 ## Assumptions and limits
 

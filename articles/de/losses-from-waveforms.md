@@ -24,7 +24,7 @@ P_sw = (Σ E_on + Σ E_off + Σ E_rec) / T
 
 Die Energien werden aus dem Datenblatt skaliert, siehe [Schaltenergien](switching-energy.md). Ein Einschalten, während die antiparallele Diode leitet, geschieht spannungslos und kostet nichts. Ist C_oss angegeben, zeigt die Ladung, die die Diode in der Totzeit geführt hat, ob der Knoten ganz umgeladen worden wäre.
 
-Mit einem Wärmenetz folgen die Durchlasswerte der Sperrschichttemperatur, und die Schaltung wird neu simuliert, bis beides zusammenpasst, siehe [Sperrschichttemperatur](junction-temperature.md).
+Mit einem Wärmenetz folgen die Durchlasswerte der Sperrschichttemperatur. Die Desktop-Anwendung simuliert die Schaltung neu, bis beides zusammenpasst, die Android-App wertet nur die Verluste neu aus, siehe [Sperrschichttemperatur](junction-temperature.md).
 
 ## Annahmen und Grenzen
 
