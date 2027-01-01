@@ -15,7 +15,7 @@ D_eff = V_r / (k · V_in + V_r)
 ΔI = V_in · D_eff · T / (L_m + L_lk)
 ```
 
-These are the values for continuous conduction. The mean magnetizing current follows from the charge balance of the output. In discontinuous conduction the energy of the peak current is transferred completely in every period.
+These are the values for continuous conduction. The mean magnetizing current follows from the charge balance of the output. In discontinuous conduction the magnetizing energy of the peak current leaves the core completely in every period, to the output and in part to the clamp.
 
 **Clamp.** At every turn-off the energy in the leakage flows into the clamp together with a part of the magnetizing energy:
 

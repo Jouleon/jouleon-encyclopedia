@@ -15,7 +15,7 @@ D_eff = V_r / (k · V_in + V_r)
 ΔI = V_in · D_eff · T / (L_m + L_lk)
 ```
 
-Das sind die Werte für den nicht lückenden Betrieb. Der mittlere Magnetisierungsstrom folgt aus der Ladungsbilanz des Ausgangs. Im lückenden Betrieb wird die Energie des Spitzenstroms in jeder Periode ganz übertragen.
+Das sind die Werte für den nicht lückenden Betrieb. Der mittlere Magnetisierungsstrom folgt aus der Ladungsbilanz des Ausgangs. Im lückenden Betrieb verlässt die Magnetisierungsenergie des Spitzenstroms in jeder Periode den Kern ganz, zum Ausgang und zu einem Teil in die Klemmung.
 
 **Klemmung.** Bei jedem Ausschalten fließt die Energie der Streuinduktivität zusammen mit einem Teil der Magnetisierungsenergie in die Klemmung:
 
