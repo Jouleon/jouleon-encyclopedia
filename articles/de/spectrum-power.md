@@ -28,6 +28,8 @@ Q_1 = V_1 · I_1 · sin φ_1      Grundschwingungsblindleistung
 
 Bei drei Phasen sind P, Q_1 und S die Summen über die Phasen.
 
+Zu den Grenzwerten am Netz siehe [Netzoberschwingungen](mains-harmonics.md).
+
 ## Annahmen und Grenzen
 
 - Die Grundfrequenz muss stimmen und das Signal eingeschwungen sein. Sonst verteilt sich eine Linie auf ihre Nachbarn.

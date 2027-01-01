@@ -28,6 +28,8 @@ Q_1 = V_1 · I_1 · sin φ_1      fundamental reactive power
 
 For three phases P, Q_1 and S are the sums over the phases.
 
+For the limits at the mains see [mains harmonics](mains-harmonics.md).
+
 ## Assumptions and limits
 
 - The fundamental frequency must be right and the signal settled. Otherwise one line spreads over its neighbours.
