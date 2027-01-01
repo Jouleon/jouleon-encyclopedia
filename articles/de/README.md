@@ -79,6 +79,9 @@ Wie jede Rechnung von Jouleon funktioniert. [English](../en/README.md)
 - [Schalter und Dioden: Schaltzeitpunkte finden](solver-events.md)
 - [Nichtlineare Gleichungen lösen](solver-newton.md)
 - [Genauigkeit und wie man sie prüft](solver-accuracy.md)
+- [Der Rechenkern: was bei einem Lauf passiert](kernel-circuit.md)
+- [LU-Zerlegung im Detail](kernel-lu.md)
+- [Der Feldlöser im Detail](kernel-field.md)
 
 ## Auslegung und Auswertung
 

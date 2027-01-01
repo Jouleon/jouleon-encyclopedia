@@ -25,7 +25,7 @@ Integral values such as resistance and inductance are taken from the energy or t
 error ∝ h²        (h: size of the triangles)
 ```
 
-What is solved in detail: [magnetic field and eddy currents](field-magnetic.md), [magnetic field over time](field-transient.md), [electric field and current flow](field-electric.md) and [temperature field](field-thermal.md).
+How this works inside is described in [the field solver in detail](kernel-field.md). What is solved in detail: [magnetic field and eddy currents](field-magnetic.md), [magnetic field over time](field-transient.md), [electric field and current flow](field-electric.md) and [temperature field](field-thermal.md).
 
 ## Assumptions and limits
 

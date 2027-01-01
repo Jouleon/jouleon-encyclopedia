@@ -37,6 +37,8 @@ If a state misses the limit, the step is repeated with a shorter length. If all 
 - **Real switching edges** with their MOSFET models use TR-BDF2, see [real switching edges](switching-edges.md).
 - **Magnetic fields over time** use the backward Euler method, see [magnetic field over time](field-transient.md).
 
+How the steps follow each other is described in [the kernel](kernel-circuit.md).
+
 ## Assumptions and limits
 
 - The tolerance limits the error of one step, not that of the whole run. With many steps the errors add up, above all in circuits that oscillate with little damping.

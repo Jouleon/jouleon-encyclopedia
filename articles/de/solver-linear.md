@@ -31,6 +31,8 @@ Die Matrix des Feldes ist symmetrisch, deshalb genügt ein Faktor. Das Netz wird
 
 Passt die Zerlegung nicht in den dafür vorgesehenen Speicher, tritt eine unvollständige an ihre Stelle. Dann braucht das Verfahren mehr Durchgänge und erreicht dieselbe Toleranz.
 
+Mehr zu beiden: [LU-Zerlegung im Detail](kernel-lu.md) und [der Feldlöser im Detail](kernel-field.md).
+
 ## Annahmen und Grenzen
 
 - Gerechnet wird mit etwa 16 Stellen (doppelte Genauigkeit). Sehr verschiedene Werte in einer Schaltung, etwa 1 µΩ neben 1 GΩ, kosten einen Teil davon.

@@ -31,6 +31,8 @@ The matrix of the field is symmetric, so one factor is enough. The mesh is cut i
 
 If the factors do not fit into the memory that is reserved for them, an incomplete decomposition takes their place. The iteration then needs more rounds and reaches the same tolerance.
 
+More about both: [LU decomposition in detail](kernel-lu.md) and [the field solver in detail](kernel-field.md).
+
 ## Assumptions and limits
 
 - Calculations use numbers with about 16 digits (double precision). Very different values in one circuit, such as 1 µΩ next to 1 GΩ, cost some of them.

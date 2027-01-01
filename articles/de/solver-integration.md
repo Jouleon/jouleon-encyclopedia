@@ -37,6 +37,8 @@ Fehler ≈ h³/12 · |x‴|  ≤  abs_tol + rel_tol · max|x|
 - **Reale Schaltflanken** mit ihren MOSFET-Modellen nutzen TR-BDF2, siehe [reale Schaltflanken](switching-edges.md).
 - **Magnetfelder über der Zeit** nutzen das rückwärtige Euler-Verfahren, siehe [Magnetfeld über der Zeit](field-transient.md).
 
+Wie die Schritte aufeinander folgen, beschreibt [der Rechenkern](kernel-circuit.md).
+
 ## Annahmen und Grenzen
 
 - Die Toleranz begrenzt den Fehler eines Schritts, nicht den des ganzen Laufs. Bei vielen Schritten summieren sich die Fehler, vor allem in Schaltungen, die schwach gedämpft schwingen.

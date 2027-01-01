@@ -79,6 +79,9 @@ How each calculation of Jouleon works. [Deutsch](../de/README.md)
 - [Switches and diodes: finding the switching instants](solver-events.md)
 - [Solving non-linear equations](solver-newton.md)
 - [Accuracy and how to check it](solver-accuracy.md)
+- [The kernel: what happens during a run](kernel-circuit.md)
+- [LU decomposition in detail](kernel-lu.md)
+- [The field solver in detail](kernel-field.md)
 
 ## Design and evaluation
 

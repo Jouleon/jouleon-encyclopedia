@@ -25,7 +25,7 @@ Integrale Werte wie Widerstand und Induktivität kommen aus der Energie oder dem
 Fehler ∝ h²
 ```
 
-Was im Einzelnen gelöst wird: [Magnetfeld und Wirbelströme](field-magnetic.md), [Magnetfeld über der Zeit](field-transient.md), [elektrisches Feld und Strömungsfeld](field-electric.md) und [Temperaturfeld](field-thermal.md).
+Wie das innen abläuft, beschreibt [der Feldlöser im Detail](kernel-field.md). Was im Einzelnen gelöst wird: [Magnetfeld und Wirbelströme](field-magnetic.md), [Magnetfeld über der Zeit](field-transient.md), [elektrisches Feld und Strömungsfeld](field-electric.md) und [Temperaturfeld](field-thermal.md).
 
 ## Annahmen und Grenzen
 
