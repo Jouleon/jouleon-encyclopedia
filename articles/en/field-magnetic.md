@@ -19,6 +19,8 @@ L = 2 · W / I²
 
 W is the energy of the field. With a B-H curve the permeability depends on the field, and the system is solved repeatedly with Newton's method.
 
+The formula for L holds for constant permeability. With a B-H curve Jouleon gives the apparent inductance Ψ/I and the differential inductance dΨ/dI, where Ψ is the flux linkage.
+
 **Alternating current** in a solid conductor with the conductivity σ and the applied field strength u:
 
 ```

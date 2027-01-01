@@ -19,6 +19,8 @@ L = 2 · W / I²
 
 W ist die Energie des Felds. Mit einer B-H-Kurve hängt die Permeabilität vom Feld ab, und das System wird mit dem Newton-Verfahren wiederholt gelöst.
 
+Die Formel für L gilt bei konstanter Permeabilität. Mit einer B-H-Kurve gibt Jouleon die scheinbare Induktivität Ψ/I und die differentielle Induktivität dΨ/dI an, mit der Flussverkettung Ψ.
+
 **Wechselstrom** in einem massiven Leiter mit der Leitfähigkeit σ und der angelegten Feldstärke u:
 
 ```
