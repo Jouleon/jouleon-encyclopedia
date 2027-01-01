@@ -22,7 +22,7 @@ P is the heat that the semiconductors and heat sources feed in.
 Z_th(t) = Σ R_i · (1 − exp(−t/τ_i))
 ```
 
-These terms have no physical places. When a heat sink is connected, Jouleon converts them to a Cauer ladder, whose nodes are real layers between junction and case.
+These terms have no physical places. When a heat sink is connected, Jouleon converts them to a Cauer ladder. Its nodes are temperatures, so the ladder can be continued with the heat sink. They need not match single layers of the part.
 
 **Drawn network.** A semiconductor symbol feeds its loss into the node to which it is connected. Further nodes can have thermal resistances, heat capacities, constant heat sources and fixed temperatures.
 

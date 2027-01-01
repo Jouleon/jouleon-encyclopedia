@@ -22,7 +22,7 @@ P ist die Wärme, die Halbleiter und Wärmequellen einspeisen.
 Z_th(t) = Σ R_i · (1 − exp(−t/τ_i))
 ```
 
-Diese Glieder haben keinen Ort. Wird ein Kühlkörper angeschlossen, rechnet Jouleon sie in eine Cauer-Kette um, deren Knoten echten Schichten zwischen Sperrschicht und Gehäuse entsprechen.
+Diese Glieder haben keinen Ort. Wird ein Kühlkörper angeschlossen, rechnet Jouleon sie in eine Cauer-Kette um. Deren Knoten sind Temperaturen, deshalb lässt sich die Kette mit dem Kühlkörper fortsetzen. Einzelnen Schichten des Bauteils müssen sie nicht entsprechen.
 
 **Gezeichnetes Netz.** Ein Halbleiter speist seinen Verlust in den Knoten ein, mit dem er verbunden ist. Weitere Knoten können Wärmewiderstände, Wärmekapazitäten, konstante Wärmequellen und feste Temperaturen haben.
 
