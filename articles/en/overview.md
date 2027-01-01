@@ -10,7 +10,7 @@ Jouleon calculates losses, temperatures, waveforms, emissions and fields of powe
 
 There are four simulation modes for a converter:
 
-- **Analytic** (mode 1): closed formulas for the currents of an ideal converter give the losses. This takes microseconds and is the best start. Each converter has its own article, for example [buck](buck.md) or [three-phase inverter](b6-inverter.md).
+- **Analytic** (mode 1): closed formulas for the currents of an ideal converter give the losses. For most converters this takes microseconds and is the best start. Each converter has its own article, for example [buck](buck.md) or [three-phase inverter](b6-inverter.md).
 - **Switching** (mode 2): the circuit is integrated period after period until it repeats, see [steady state](steady-state.md).
 - **Shooting** (mode 3): Newton's method looks for the steady state directly. The result is the same as in mode 2, usually much faster.
 - **Load profile** (mode 4): the operating point changes over time, and the heat capacities decide how fast the junctions follow, see [load profile and lifetime](mission-lifetime.md).

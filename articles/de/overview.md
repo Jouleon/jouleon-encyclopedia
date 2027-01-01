@@ -10,7 +10,7 @@ Jouleon berechnet Verluste, Temperaturen, Zeitverläufe, Störaussendung und Fel
 
 Für einen Wandler gibt es vier Simulationsmodi:
 
-- **Analytisch** (Modus 1): Geschlossene Formeln für die Ströme eines idealen Wandlers ergeben die Verluste. Das dauert Mikrosekunden und ist der beste Einstieg. Jeder Wandler hat einen eigenen Artikel, zum Beispiel [Tiefsetzsteller](buck.md) oder [Drehstrom-Wechselrichter](b6-inverter.md).
+- **Analytisch** (Modus 1): Geschlossene Formeln für die Ströme eines idealen Wandlers ergeben die Verluste. Das dauert bei den meisten Wandlern Mikrosekunden und ist der beste Einstieg. Jeder Wandler hat einen eigenen Artikel, zum Beispiel [Tiefsetzsteller](buck.md) oder [Drehstrom-Wechselrichter](b6-inverter.md).
 - **Schaltend** (Modus 2): Die Schaltung wird Periode für Periode integriert, bis sie sich wiederholt, siehe [eingeschwungener Zustand](steady-state.md).
 - **Shooting** (Modus 3): Das Newton-Verfahren sucht den eingeschwungenen Zustand direkt. Das Ergebnis ist dasselbe wie in Modus 2, meist viel schneller.
 - **Lastprofil** (Modus 4): Der Arbeitspunkt ändert sich über die Zeit, und die Wärmekapazitäten bestimmen, wie schnell die Sperrschichten folgen, siehe [Lastprofil und Lebensdauer](mission-lifetime.md).
