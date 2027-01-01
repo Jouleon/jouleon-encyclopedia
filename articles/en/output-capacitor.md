@@ -25,6 +25,8 @@ push-pull, full bridge:   ΔV = ΔI / (16 · f_sw · C)
 boost, flyback:           ΔV = I_out · D / (f_sw · C)
 ```
 
+The last line holds in continuous conduction while the rectifier current does not fall below I_out (flyback: without leakage).
+
 Jouleon calculates the charge from the exact current shape. It therefore also covers discontinuous conduction and the leakage inductance of the full bridge.
 
 ## Assumptions and limits

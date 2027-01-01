@@ -27,6 +27,8 @@ push-pull, full bridge:   ΔV = ΔI / (16 · f_sw · C)
 boost, flyback:           ΔV = I_out · D / (f_sw · C)
 ```
 
+Die letzte Zeile gilt im nicht lückenden Betrieb, solange der Gleichrichterstrom nicht unter I_out fällt (Sperrwandler: ohne Streuung).
+
 Jouleon berechnet die Ladung aus der genauen Stromform. Deshalb sind auch der lückende Betrieb und die Streuinduktivität der Vollbrücke abgedeckt.
 
 ## Annahmen und Grenzen
