@@ -30,6 +30,7 @@ Eine Schaltung nur aus thermischen Bauteilen wird ganz ohne Halbleiter berechnet
 
 - Die Schaltung wird einmal simuliert. Bei der neuen Temperatur werden nicht die Verläufe, sondern nur die Verluste neu berechnet.
 - Ein Bauteil ohne gezeichneten Weg zur Umgebung oder zu einer festen Temperatur bekommt 40 K/W zur Umgebung. Zeichne den Weg, damit die Temperatur aussagekräftig ist.
+- Bei thermischem Weglaufen zeigt die App eine Warnung und die Verluste bei Umgebungstemperatur. Lässt sich das Wärmenetz aus einem anderen Grund nicht lösen, erscheinen die Verluste bei der eingestellten Sperrschichttemperatur.
 - Ist die Schaltung in der zweiten Hälfte des Laufs nicht eingeschwungen, stimmen die Verluste nicht. Wähle eine längere Simulationszeit.
 - Eigene Temperaturkoeffizienten und Datenblatttabellen gibt es in der Desktop-Anwendung.
 

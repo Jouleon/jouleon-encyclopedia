@@ -30,6 +30,7 @@ A circuit of thermal parts only is calculated without any semiconductor, in the 
 
 - The circuit is simulated once. The waveforms are not calculated again at the new temperature, only the losses are.
 - A device without a drawn path to ambient or to a fixed temperature gets 40 K/W to ambient. Draw the path to get a meaningful temperature.
+- On thermal runaway the app shows a warning and the losses at ambient temperature. If the thermal network cannot be solved for another reason, the losses at the junction temperature you set are shown.
 - If the circuit has not settled in the second half of the run, the losses are off. Choose a longer simulation time.
 - For your own temperature coefficients and data sheet tables use the desktop application.
 

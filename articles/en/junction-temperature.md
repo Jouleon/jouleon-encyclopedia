@@ -1,6 +1,6 @@
 # Junction temperature
 
-> Losses depend on the junction temperature, and the junction temperature depends on the losses. Jouleon repeats both calculations until they agree. If the temperature keeps running away, the result is an error and not a number.
+> Losses depend on the junction temperature, and the junction temperature depends on the losses. Jouleon repeats both calculations until they agree. If the temperature keeps running away, there is no stable result, and Jouleon reports that.
 
 ## What is calculated
 

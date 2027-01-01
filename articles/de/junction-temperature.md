@@ -1,6 +1,6 @@
 # Sperrschichttemperatur
 
-> Die Verluste hängen von der Sperrschichttemperatur ab und die Sperrschichttemperatur von den Verlusten. Jouleon wiederholt beide Rechnungen, bis sie zusammenpassen. Läuft die Temperatur davon, ist das Ergebnis eine Fehlermeldung und keine Zahl.
+> Die Verluste hängen von der Sperrschichttemperatur ab und die Sperrschichttemperatur von den Verlusten. Jouleon wiederholt beide Rechnungen, bis sie zusammenpassen. Läuft die Temperatur davon, gibt es kein stabiles Ergebnis, und Jouleon meldet das.
 
 ## Was berechnet wird
 
