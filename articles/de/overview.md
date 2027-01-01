@@ -19,6 +19,8 @@ In allen Modi hängen die Verluste von der Sperrschichttemperatur ab und die Spe
 
 Eine eigene Schaltung wird immer simuliert, ebenso jede Schaltung in der Android-App, siehe [Zeitverlauf](transient.md) und [Verluste aus Zeitverläufen](losses-from-waveforms.md). Induktivitäten, Widerstände und Wirbelströme einer Geometrie kommen aus einer [2D-Feldlösung](field-method.md).
 
+Wie die Gleichungen dahinter gelöst werden, beschreibt die Rubrik Lösungsverfahren, angefangen bei [vom Schaltplan zum Gleichungssystem](solver-equations.md). Wie genau das ist, steht unter [Genauigkeit](solver-accuracy.md).
+
 Der Assistent startet diese Rechnungen nur und erklärt die Ergebnisse. Er rechnet nicht selbst.
 
 ## Annahmen und Grenzen

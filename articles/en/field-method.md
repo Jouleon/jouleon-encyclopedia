@@ -11,7 +11,7 @@ Fields, resistances, inductances, capacitances, losses and temperatures of a cro
 - **Geometry:** shapes with materials, drawn, from a template or imported from a DXF or Gmsh file.
 - **Mesh:** a Delaunay triangulation that follows all edges, with a limit for the smallest angle. Where a field changes quickly, for example in the skin of a conductor, the triangles must be small.
 - **Equations:** the potential is linear on each triangle (finite element method of first order). Field strength and flux density are constant on it.
-- **Solution:** the system of equations is factorised directly. Every solution must then pass a test of the remaining error.
+- **Solution:** the system of equations is factorised directly. Every solution must then pass a test of the remaining error, see [solving linear systems](solver-linear.md).
 
 ```
 K · u = b

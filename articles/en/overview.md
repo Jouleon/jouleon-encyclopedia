@@ -19,6 +19,8 @@ In all modes the losses depend on the junction temperature and the junction temp
 
 A circuit of your own is always simulated, and so is every circuit in the Android app, see [transient](transient.md) and [losses from waveforms](losses-from-waveforms.md). Inductances, resistances and eddy currents of a geometry come from a [2D field solution](field-method.md).
 
+How the equations behind this are solved is described under Solution methods, starting with [from the schematic to the system of equations](solver-equations.md). How accurate that is, is described under [accuracy](solver-accuracy.md).
+
 The assistant only starts these calculations and explains the results. It does not calculate itself.
 
 ## Assumptions and limits

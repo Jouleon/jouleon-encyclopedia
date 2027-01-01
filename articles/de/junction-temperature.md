@@ -23,7 +23,7 @@ T_j,k = T_s + (R_jc,k + R_cs,k) · P_k(T_j,k)
 
 Die Rechnung beginnt bei Umgebungstemperatur, wertet die Verluste aus, berechnet neue Temperaturen und beginnt von vorn. Sie endet, wenn sich die Temperaturen um weniger als eine kleine Toleranz ändern.
 
-Pendelt die Rechnung, zum Beispiel weil ein Verlust mit der Temperatur steil fällt, wird sie mit kleineren Schritten wiederholt. Die Lösung ändert sich dadurch nicht.
+Pendelt die Rechnung, zum Beispiel weil ein Verlust mit der Temperatur steil fällt, wird sie mit kleineren Schritten wiederholt. Die Lösung ändert sich dadurch nicht. Zum Verfahren siehe [nichtlineare Gleichungen lösen](solver-newton.md).
 
 **Thermisches Weglaufen.** Steigt der Verlust mit der Temperatur schneller, als der Kühlkörper die Wärme abführt, gibt es keine stabile Temperatur:
 

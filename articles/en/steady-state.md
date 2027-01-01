@@ -22,7 +22,7 @@ The state x holds all capacitor voltages and inductor currents. Simulating one p
 (M − 1) · Δx = −(Φ(x_0) − x_0)        x_0 → x_0 + Δx
 ```
 
-M follows from the circuit between the switching instants. A few periods are usually enough, whatever the damping. If a step leads nowhere, Jouleon takes smaller steps or simulates some periods in between.
+M follows from the circuit between the switching instants. A few periods are usually enough, whatever the damping. If a step leads nowhere, Jouleon takes smaller steps or simulates some periods in between. For the method see [solving non-linear equations](solver-newton.md).
 
 With a thermal setup the circuit is solved again at every new [junction temperature](junction-temperature.md).
 

@@ -71,6 +71,15 @@ How each calculation of Jouleon works. [Deutsch](../de/README.md)
 - [Electric field, capacitance and current flow](field-electric.md)
 - [Temperature field](field-thermal.md)
 
+## Solution methods
+
+- [From the schematic to the system of equations](solver-equations.md)
+- [Solving linear systems of equations](solver-linear.md)
+- [Integration over time](solver-integration.md)
+- [Switches and diodes: finding the switching instants](solver-events.md)
+- [Solving non-linear equations](solver-newton.md)
+- [Accuracy and how to check it](solver-accuracy.md)
+
 ## Design and evaluation
 
 - [Load profile and lifetime](mission-lifetime.md)

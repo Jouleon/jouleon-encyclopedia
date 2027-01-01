@@ -14,9 +14,9 @@ Between two switching instants the circuit is linear. Inductors and capacitors a
 v(t+h) = v(t) + h/(2·C) · (i(t) + i(t+h))
 ```
 
-**Step length.** After every step the error is estimated from the last points. If it is too large, the step is repeated with a shorter length. If it is small, the next step becomes longer.
+**Step length.** After every step the error is estimated from the last points. If it is too large, the step is repeated with a shorter length. If it is small, the next step becomes longer. More about this: [integration over time](solver-integration.md).
 
-**Switches and diodes.** A gate edge is always a time point. A diode turns off where its current crosses zero and on where its voltage reaches the threshold. This instant is searched for within the step, and the calculation continues from there with the new circuit. The currents of the inductors and the voltages of the capacitors stay the same at that moment.
+**Switches and diodes.** A gate edge is always a time point. A diode turns off where its current crosses zero and on where its voltage reaches the threshold. This instant is searched for within the step, and the calculation continues from there with the new circuit. The currents of the inductors and the voltages of the capacitors stay the same at that moment. More about this: [switches and diodes](solver-events.md).
 
 **Circuits without switches** are integrated with a method of fourth order (SDIRK4) where the error sets the step length.
 

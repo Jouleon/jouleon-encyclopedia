@@ -14,7 +14,7 @@ Jouleon uses modified nodal analysis. At every node the sum of the currents is z
 A · x = b        x = (node voltages, branch currents)
 ```
 
-Capacitors do not appear, inductors have a voltage of zero. The system is solved directly with a sparse LU factorisation.
+Capacitors do not appear, inductors have a voltage of zero. The system is solved directly with an LU decomposition, see [from the schematic to the system of equations](solver-equations.md) and [solving linear systems](solver-linear.md).
 
 In a circuit with switches and diodes their states are needed first. The switches follow their gate signal at the start of the run, and every diode is on or off so that current and voltage fit: a conducting diode carries a positive current, a blocking one has less than its threshold voltage.
 

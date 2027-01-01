@@ -71,6 +71,15 @@ Wie jede Rechnung von Jouleon funktioniert. [English](../en/README.md)
 - [Elektrisches Feld, Kapazität und Strömungsfeld](field-electric.md)
 - [Temperaturfeld](field-thermal.md)
 
+## Lösungsverfahren
+
+- [Vom Schaltplan zum Gleichungssystem](solver-equations.md)
+- [Lineare Gleichungssysteme lösen](solver-linear.md)
+- [Integration über der Zeit](solver-integration.md)
+- [Schalter und Dioden: Schaltzeitpunkte finden](solver-events.md)
+- [Nichtlineare Gleichungen lösen](solver-newton.md)
+- [Genauigkeit und wie man sie prüft](solver-accuracy.md)
+
 ## Auslegung und Auswertung
 
 - [Lastprofil und Lebensdauer](mission-lifetime.md)

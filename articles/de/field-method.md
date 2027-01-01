@@ -11,7 +11,7 @@ Felder, Widerstände, Induktivitäten, Kapazitäten, Verluste und Temperaturen e
 - **Geometrie:** Formen mit Materialien, gezeichnet, aus einer Vorlage oder aus einer DXF- oder Gmsh-Datei.
 - **Netz:** eine Delaunay-Triangulierung, die allen Kanten folgt, mit einer Grenze für den kleinsten Winkel. Wo sich ein Feld schnell ändert, zum Beispiel in der Haut eines Leiters, müssen die Dreiecke klein sein.
 - **Gleichungen:** Das Potenzial ist auf jedem Dreieck linear (Finite-Elemente-Methode erster Ordnung). Feldstärke und Flussdichte sind darauf konstant.
-- **Lösung:** Das Gleichungssystem wird direkt zerlegt. Jede Lösung muss danach eine Prüfung des Restfehlers bestehen.
+- **Lösung:** Das Gleichungssystem wird direkt zerlegt. Jede Lösung muss danach eine Prüfung des Restfehlers bestehen, siehe [lineare Gleichungssysteme lösen](solver-linear.md).
 
 ```
 K · u = b

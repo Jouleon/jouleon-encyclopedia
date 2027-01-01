@@ -22,7 +22,7 @@ Der Zustand x enthält alle Kondensatorspannungen und Spulenströme. Die Simulat
 (M − 1) · Δx = −(Φ(x_0) − x_0)        x_0 → x_0 + Δx
 ```
 
-M folgt aus der Schaltung zwischen den Schaltzeitpunkten. Meist reichen wenige Perioden, unabhängig von der Dämpfung. Führt ein Schritt nicht weiter, nimmt Jouleon kleinere Schritte oder simuliert einige Perioden dazwischen.
+M folgt aus der Schaltung zwischen den Schaltzeitpunkten. Meist reichen wenige Perioden, unabhängig von der Dämpfung. Führt ein Schritt nicht weiter, nimmt Jouleon kleinere Schritte oder simuliert einige Perioden dazwischen. Zum Verfahren siehe [nichtlineare Gleichungen lösen](solver-newton.md).
 
 Mit einem Wärmemodell wird die Schaltung bei jeder neuen [Sperrschichttemperatur](junction-temperature.md) erneut gelöst.
 

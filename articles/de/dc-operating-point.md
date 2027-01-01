@@ -14,7 +14,7 @@ Jouleon nutzt die modifizierte Knotenanalyse. An jedem Knoten ist die Summe der 
 A · x = b
 ```
 
-Kondensatoren kommen nicht vor, Spulen haben die Spannung null. Das System wird direkt mit einer LU-Zerlegung für dünn besetzte Matrizen gelöst.
+Kondensatoren kommen nicht vor, Spulen haben die Spannung null. Das System wird direkt mit einer LU-Zerlegung gelöst, siehe [vom Schaltplan zum Gleichungssystem](solver-equations.md) und [lineare Gleichungssysteme lösen](solver-linear.md).
 
 Hat die Schaltung Schalter und Dioden, werden zuerst deren Zustände gebraucht. Die Schalter folgen ihrem Gate-Signal am Anfang des Laufs, und jede Diode ist so ein- oder ausgeschaltet, dass Strom und Spannung passen: Eine leitende Diode führt positiven Strom, an einer sperrenden liegt weniger als ihre Schleusenspannung.
 
