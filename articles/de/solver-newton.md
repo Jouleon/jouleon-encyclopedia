@@ -28,7 +28,7 @@ Jouleon nutzt es für
 T_j → T_a + Z · P(T_j)
 ```
 
-Sie endet, wenn sich die Temperaturen um weniger als 0,000001 K ändern. Die früheren Durchgänge helfen, den Weg abzukürzen (Anderson-Beschleunigung). Sie konvergiert nur, wenn der Kühlkörper mehr zusätzliche Wärme abführt, als die Verluste bringen, siehe [Sperrschichttemperatur](junction-temperature.md).
+Sie endet, wenn sich die Temperaturen um weniger als 0,000001 K ändern. Bei mehreren Bauteilen helfen die früheren Durchgänge, den Weg abzukürzen (Anderson-Beschleunigung). Die Schleife konvergiert nur, wenn der Kühlkörper mehr zusätzliche Wärme abführt, als die Verluste bringen, siehe [Sperrschichttemperatur](junction-temperature.md).
 
 **Kennlinien aus Geraden.** Eine sättigende Spule folgt einer Tabelle mit Geraden zwischen den Punkten. Auf einer Geraden ist die Schaltung linear. Jouleon löst mit einer Geraden, prüft, ob das Ergebnis auf ihr liegt, und geht sonst zur nächsten weiter, siehe [nichtlineare L und C](nonlinear-lc.md).
 

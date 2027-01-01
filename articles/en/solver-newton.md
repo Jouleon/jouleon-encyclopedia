@@ -28,7 +28,7 @@ Jouleon uses it for
 T_j → T_a + Z · P(T_j)
 ```
 
-It stops when the temperatures change by less than 0.000001 K. The earlier rounds are used to shorten the way (Anderson acceleration). It only converges if the heat sink removes more additional heat than the losses add, see [junction temperature](junction-temperature.md).
+It stops when the temperatures change by less than 0.000001 K. With several devices the earlier rounds are used to shorten the way (Anderson acceleration). The iteration only converges if the heat sink removes more additional heat than the losses add, see [junction temperature](junction-temperature.md).
 
 **Characteristics made of straight lines.** A saturating inductor follows a table with straight lines between its points. On one line the circuit is linear. Jouleon solves with one line, checks whether the result lies on it, and otherwise goes on to the next line, see [non-linear L and C](nonlinear-lc.md).
 
