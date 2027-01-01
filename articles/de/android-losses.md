@@ -1,0 +1,39 @@
+# Verluste und Temperaturen in der Android-App
+
+> Die Verluste kommen aus den simulierten Strömen der zweiten Hälfte des Laufs. Mit gezeichnetem Wärmenetz wird die Sperrschichttemperatur gemeinsam mit den Verlusten gelöst, sonst gilt die eingestellte Temperatur. Temperaturkoeffizienten und Bezugspunkt der Schaltenergien sind fest.
+
+## Was berechnet wird
+
+Durchlass-, Schalt- und Sperrverzögerungsverlust jedes MOSFETs, Schalters und jeder Diode nach einem Zeitlauf sowie die Sperrschichttemperaturen.
+
+## Wie gerechnet wird
+
+Gemittelt wird über ganze Schaltperioden in der zweiten Hälfte des Laufs, damit das Einschwingen nicht zählt. Den Weg beschreibt der Artikel [Verluste aus Zeitverläufen](losses-from-waveforms.md).
+
+Die Android-App nutzt diese festen Werte, weil ihre Bauteile nur wenige Parameter haben:
+
+```
+R_DS(on)(T_j) = R_on · (1 + 0.006 · (T_j − 25 °C))
+E_on(T_j) = E_on · (1 + 0.003 · (T_j − 25 °C))
+E_off(T_j) = E_off · (1 + 0.002 · (T_j − 25 °C))
+V_F(T_j) = V_F0 − 0.002 V/K · (T_j − 25 °C)
+E = E_ref · (I / 10 A) · (V / 48 V)
+```
+
+Die eingegebenen Energien gehören also zu 10 A und 48 V.
+
+**Temperatur.** Ohne thermische Bauteile gelten alle Verluste bei der eingestellten Sperrschichttemperatur. Mit einem Wärmenetz speist jedes Bauteil seinen Verlust in seinen Knoten ein, und Verluste und Temperaturen werden wiederholt, bis sie zusammenpassen, siehe [Sperrschichttemperatur](junction-temperature.md).
+
+Eine Schaltung nur aus thermischen Bauteilen wird ganz ohne Halbleiter berechnet, im eingeschwungenen Zustand oder als [Erwärmungskurve](temperature-course.md).
+
+## Annahmen und Grenzen
+
+- Die Schaltung wird einmal simuliert. Bei der neuen Temperatur werden nicht die Verläufe, sondern nur die Verluste neu berechnet.
+- Ein Bauteil ohne gezeichneten Weg zur Umgebung oder zu einer festen Temperatur bekommt 40 K/W zur Umgebung. Zeichne den Weg, damit die Temperatur aussagekräftig ist.
+- Ist die Schaltung in der zweiten Hälfte des Laufs nicht eingeschwungen, stimmen die Verluste nicht. Wähle eine längere Simulationszeit.
+- Eigene Temperaturkoeffizienten und Datenblatttabellen gibt es in der Desktop-Anwendung.
+
+## Quellen
+
+- D. Graovac, M. Pürschel: IGBT Power Losses Calculation Using the Data-Sheet Parameters, Infineon application note v1.1, 2009
+- Source code of the calculation: <https://github.com/jouleon/jouleon-android>

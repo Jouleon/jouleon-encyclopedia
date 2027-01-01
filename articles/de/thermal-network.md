@@ -1,0 +1,40 @@
+# Wärmenetz
+
+> Wärmestrom wird wie elektrischer Strom behandelt und Temperaturerhöhung wie Spannung. Wärmewiderstände, Wärmekapazitäten, Wärmequellen und feste Temperaturen bilden ein Netz, das wie eine elektrische Schaltung gelöst wird.
+
+## Was berechnet wird
+
+Die Temperatur jedes Knotens eines Wärmenetzes: Sperrschicht, Gehäuse, Kühlkörper und die Knoten eines selbst gezeichneten Netzes.
+
+## Wie gerechnet wird
+
+An jedem Knoten fließt so viel Wärme hinein wie hinaus. Mit den Wärmeleitwerten G = 1/R_th ist das ein lineares Gleichungssystem:
+
+```
+G · (T − T_a) = P
+```
+
+P ist die Wärme, die Halbleiter und Wärmequellen einspeisen.
+
+**Aus dem Datenblatt.** Die meisten Datenblätter geben die thermische Impedanz als Summe von Exponentialgliedern an (Foster-Form):
+
+```
+Z_th(t) = Σ R_i · (1 − exp(−t/τ_i))
+```
+
+Diese Glieder haben keinen Ort. Wird ein Kühlkörper angeschlossen, rechnet Jouleon sie in eine Cauer-Kette um, deren Knoten echten Schichten zwischen Sperrschicht und Gehäuse entsprechen.
+
+**Gezeichnetes Netz.** Ein Halbleiter speist seinen Verlust in den Knoten ein, mit dem er verbunden ist. Weitere Knoten können Wärmewiderstände, Wärmekapazitäten, konstante Wärmequellen und feste Temperaturen haben.
+
+Im eingeschwungenen Zustand haben die Wärmekapazitäten keinen Einfluss. Sie bestimmen, wie schnell die Temperaturen folgen, siehe [Temperaturverlauf](temperature-course.md).
+
+## Annahmen und Grenzen
+
+- Die Widerstände hängen nicht von der Temperatur ab. Freie Konvektion und Strahlung werden in Wirklichkeit mit steigender Temperatur besser.
+- Die Wärme fließt nur über die gezeichneten Wege. Eine nicht gezeichnete Erwärmung durch Nachbarn fehlt.
+- Jeder Knoten braucht einen Weg zur Umgebung oder zu einer festen Temperatur.
+
+## Quellen
+
+- Infineon AN2008-03: Thermal equivalent circuit models
+- A. Wintrich et al.: Application Manual Power Semiconductors, 2nd ed., SEMIKRON 2015
