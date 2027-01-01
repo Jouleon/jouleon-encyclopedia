@@ -11,7 +11,7 @@ Schwingkreisströme, übertragene Leistung, geschaltete Ströme, spannungsloses 
 Zwischen zwei Schaltzeitpunkten ist die Schaltung aus Resonanzkondensatoren, Serieninduktivitäten und Hauptinduktivität linear. Ihr Zustand x folgt aus einer Matrixexponentialfunktion plus dem Anteil der konstanten Quellen, Zeitschritte sind nicht nötig:
 
 ```
-x(t + Δt) = exp(A · Δt) · x(t) + (part from the constant sources)
+x(t + Δt) = exp(A · Δt) · x(t) + (Anteil der konstanten Quellen)
 ```
 
 Die beiden Halbperioden sind gespiegelt. Das Newton-Verfahren sucht den Anfangszustand, der diese Bedingung erfüllt:

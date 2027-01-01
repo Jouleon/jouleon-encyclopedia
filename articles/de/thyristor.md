@@ -13,8 +13,8 @@ Der Thyristor schaltet ein, wenn ein Gate-Puls auf eine Vorwärtsspannung trifft
 Mit glattem, nicht lückendem Gleichstrom I_d sind die mittleren Ausgangsspannungen der einphasigen und der dreiphasigen Brücke:
 
 ```
-single-phase bridge:  V_d = (2·V̂/π) · cos α − (2/π)·ω·L_s·I_d
-three-phase bridge:   V_d = (3·V̂_LL/π) · cos α − (3/π)·ω·L_s·I_d
+einphasige Brücke:    V_d = (2·V̂/π) · cos α − (2/π)·ω·L_s·I_d
+dreiphasige Brücke:   V_d = (3·V̂_LL/π) · cos α − (3/π)·ω·L_s·I_d
 ```
 
 V̂ ist der Scheitelwert der Netzspannung, V̂_LL der zwischen zwei Leitern, L_s die Induktivität des Netzes. Der zweite Term ist der Spannungsverlust durch die Kommutierung. Die Simulation nutzt diese Formeln nicht; sie sind eine gute Kontrolle.

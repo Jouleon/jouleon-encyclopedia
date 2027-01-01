@@ -11,10 +11,10 @@ Tastgrad, Ströme, Halbleiterverluste, Klemmverlust durch die Streuenergie und S
 Mit dem Übersetzungsverhältnis n = N_p/N_s einer Primärhälfte zu einer Sekundärhälfte (D < 0,5 je Schalter):
 
 ```
-D = n · V_out / (2 · V_in)          (D < 0.5 per switch)
+D = n · V_out / (2 · V_in)          (D < 0,5 je Schalter)
 I_rms,S² = D · (I_out² + ΔI²/12) / n²
 I_avg,R = I_out / 2
-I_rms,R² = (I_out² + ΔI²/12) · (D + (0.5 − D)/2)
+I_rms,R² = (I_out² + ΔI²/12) · (D + (0,5 − D)/2)
 ```
 
 S ist ein Schalter, R ein Gleichrichter. Sind beide Schalter aus, teilen sich die zwei Gleichrichter den Spulenstrom.

@@ -11,9 +11,9 @@ Effektivstrom, Verlust im Serienwiderstand (ESR) und Spannungswelligkeit des Aus
 Für Tiefsetzsteller, Gegentaktwandler und Vollbrücke (ohne Streuung) sowie Hochsetzsteller und Sperrwandler:
 
 ```
-buck:                     I_C,rms = ΔI / √12
-push-pull, full bridge:   I_C,rms = ΔI / √12       (without leakage)
-boost, flyback:           I_C,rms = √(I_R,rms² − I_out²)
+Tiefsetzsteller:          I_C,rms = ΔI / √12
+Gegentakt, Vollbrücke:    I_C,rms = ΔI / √12       (ohne Streuung)
+Hochsetzer, Sperrwandler: I_C,rms = √(I_R,rms² − I_out²)
 P_C = I_C,rms² · ESR
 ```
 
@@ -22,9 +22,9 @@ I_R ist der Strom des Gleichrichters. In einem simulierten Modus kommt der Effek
 Die Spannungswelligkeit folgt aus der Ladung, die in einer Periode hinein- und herausfließt. In den einfachen Fällen ist das:
 
 ```
-buck:                     ΔV = ΔI / (8 · f_sw · C)
-push-pull, full bridge:   ΔV = ΔI / (16 · f_sw · C)
-boost, flyback:           ΔV = I_out · D / (f_sw · C)
+Tiefsetzsteller:          ΔV = ΔI / (8 · f_sw · C)
+Gegentakt, Vollbrücke:    ΔV = ΔI / (16 · f_sw · C)
+Hochsetzer, Sperrwandler: ΔV = I_out · D / (f_sw · C)
 ```
 
 Die letzte Zeile gilt im nicht lückenden Betrieb, solange der Gleichrichterstrom nicht unter I_out fällt (Sperrwandler: ohne Streuung).

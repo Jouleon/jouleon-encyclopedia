@@ -8,11 +8,11 @@ Der Wirkungsgrad η eines Wandlers und bei einer simulierten Schaltung die Bilan
 
 ## Wie gerechnet wird
 
-Mit der Ausgangsleistung P_out und der Summe der berechneten Verluste P_loss (erste Zeile: Leistung zum Ausgang, zweite Zeile: Leistung vom Ausgang):
+Mit der Ausgangsleistung P_out und der Summe der berechneten Verluste P_loss:
 
 ```
-power to the output:    η = P_out / (P_out + P_loss)
-power from the output:  η = (|P_out| − P_loss) / |P_out|
+Leistung zum Ausgang:  η = P_out / (P_out + P_loss)
+Leistung vom Ausgang:  η = (|P_out| − P_loss) / |P_out|
 ```
 
 Die zweite Zeile gilt, wenn die Leistung rückwärts fließt, zum Beispiel bei einer Halbbrücke im Hochsetzbetrieb oder einem Wechselrichter im Generatorbetrieb. Der Ausgang ist dann der Eingang.

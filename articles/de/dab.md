@@ -21,8 +21,8 @@ I_0 und I_φ sind die Spulenströme an den Flanken der Primär- und der Sekundä
 **Schalten.** Die Primärbrücke schaltet bei −I_0, die Sekundärbrücke bei n · I_φ. Ein positiver Wert heißt spannungsloses Einschalten und hartes Ausschalten bei diesem Strom. Ein negativer Wert heißt hartes Einschalten. Mit d = n · V_2/V_1 liegen die Grenzen (erst Primär-, dann Sekundärbrücke) bei:
 
 ```
-primary:    |φ| ≥ π/2 · (1 − 1/d)
-secondary:  |φ| ≥ π/2 · (1 − d)
+primär:    |φ| ≥ π/2 · (1 − 1/d)
+sekundär:  |φ| ≥ π/2 · (1 − d)
 ```
 
 Die Verluste werden gemeinsam mit der [Sperrschichttemperatur](junction-temperature.md) gelöst.

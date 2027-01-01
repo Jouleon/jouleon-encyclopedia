@@ -13,11 +13,11 @@ Gemittelt wird über ganze Schaltperioden in der zweiten Hälfte des Laufs, dami
 Die Android-App nutzt diese festen Werte, weil ihre Bauteile nur wenige Parameter haben:
 
 ```
-R_DS(on)(T_j) = R_on · (1 + 0.006 · (T_j − 25 °C))
-E_on(T_j) = E_on · (1 + 0.003 · (T_j − 25 °C))
-E_off(T_j) = E_off · (1 + 0.002 · (T_j − 25 °C))
-V_F(T_j) = V_F0 − 0.002 V/K · (T_j − 25 °C)
-r_F(T_j) = r_F0 · (1 + 0.004 · (T_j − 25 °C))
+R_DS(on)(T_j) = R_on · (1 + 0,006 · (T_j − 25 °C))
+E_on(T_j) = E_on · (1 + 0,003 · (T_j − 25 °C))
+E_off(T_j) = E_off · (1 + 0,002 · (T_j − 25 °C))
+V_F(T_j) = V_F0 − 0,002 V/K · (T_j − 25 °C)
+r_F(T_j) = r_F0 · (1 + 0,004 · (T_j − 25 °C))
 E = E_ref · (I / 10 A) · (V / 48 V)
 ```
 

@@ -26,7 +26,7 @@ k, α und β sind die Steinmetz-Parameter P_v = k · f^α · B̂^β für einen S
 **Wicklungsverlust** aus dem Gleichstrom und allen Harmonischen h:
 
 ```
-R_dc(T) = R_dc,20 · (1 + 0.00393 · (T − 20 °C))
+R_dc(T) = R_dc,20 · (1 + 0,00393 · (T − 20 °C))
 P_cu = R_dc(T) · (I_dc² + Σ I_h² · F_R(h · f_sw))
 ```
 

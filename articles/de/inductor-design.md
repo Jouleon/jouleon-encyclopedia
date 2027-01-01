@@ -29,7 +29,7 @@ F = 1 + (l_g / √A_e) · ln(2 · G / l_g)
 **Temperatur** aus der Oberfläche A_t des bewickelten Kerns, in W und m²:
 
 ```
-ΔT = 0.2235 · (P / A_t)^0.826
+ΔT = 0,2235 · (P / A_t)^0,826
 ```
 
 Die Verluste werden bei dieser Temperatur berechnet, und beides wird wiederholt, bis es zusammenpasst.

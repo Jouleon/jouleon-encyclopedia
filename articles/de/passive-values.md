@@ -29,8 +29,8 @@ ESR = tan δ / (2π · f · C)
 **Leiter** je Meter, hier bei hoher Frequenz: eine Doppelleitung mit Radius r und Abstand D sowie ein Koaxialkabel mit den Radien a und b:
 
 ```
-wire pair:  L' = µ0/π · arcosh(D / (2r))
-coaxial:    L' = µ0/(2π) · ln(b/a)      C' = 2π·ε0·ε_r / ln(b/a)
+Doppelleitung:  L' = µ0/π · arcosh(D / (2r))
+Koaxialkabel:   L' = µ0/(2π) · ln(b/a)      C' = 2π·ε0·ε_r / ln(b/a)
 ```
 
 Leiterbahnen über einer Massefläche folgen den Microstrip-Formeln von Hammerstad.
