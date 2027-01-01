@@ -1,6 +1,6 @@
 # Controller in the simulation
 
-> The controller works like a microcontroller: it samples at fixed instants, calculates, and the new duty cycle takes effect only at the start of a later switching period. The circuit between the samples is simulated as usual.
+> The controller works like a microcontroller: it samples at fixed instants, calculates, and the new duty cycle takes effect only at the start of a switching period. The circuit between the samples is simulated as usual.
 
 ## What is calculated
 
@@ -22,7 +22,7 @@ The duty cycle is limited to its range. While it is at a limit and the error pus
 
 In the desktop application the controller can also be a script. It can set frequency, phase shift and switch states, and react to comparators at once, for example for current control with a peak value.
 
-The Android app has the PI controller without computation delay. The gains for a wanted stability can be [calculated](controller-design.md) in the desktop application.
+The Android app has the PI controller without computation delay: a sample at the start of a switching period already sets the duty cycle of that period. The gains for a wanted stability can be [calculated](controller-design.md) in the desktop application.
 
 ## Assumptions and limits
 

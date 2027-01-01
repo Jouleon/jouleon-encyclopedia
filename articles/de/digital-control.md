@@ -1,6 +1,6 @@
 # Regler in der Simulation
 
-> Der Regler arbeitet wie ein Mikrocontroller: Er tastet zu festen Zeitpunkten ab und rechnet, und der neue Tastgrad wirkt erst am Anfang einer späteren Schaltperiode. Die Schaltung zwischen den Abtastungen wird wie sonst simuliert.
+> Der Regler arbeitet wie ein Mikrocontroller: Er tastet zu festen Zeitpunkten ab und rechnet, und der neue Tastgrad wirkt erst am Anfang einer Schaltperiode. Die Schaltung zwischen den Abtastungen wird wie sonst simuliert.
 
 ## Was berechnet wird
 
@@ -22,7 +22,7 @@ Der Tastgrad wird auf seinen Bereich begrenzt. Solange er an einer Grenze steht 
 
 In der Desktop-Anwendung kann der Regler auch ein Skript sein. Es kann Frequenz, Phasenverschiebung und Schaltzustände stellen und sofort auf Komparatoren reagieren, zum Beispiel für eine Stromregelung mit Spitzenwert.
 
-Die Android-App hat den PI-Regler ohne Rechenzeit. Die Verstärkungen für eine gewünschte Stabilität kann die Desktop-Anwendung [berechnen](controller-design.md).
+Die Android-App hat den PI-Regler ohne Rechenzeit: Eine Abtastung am Anfang einer Schaltperiode stellt schon den Tastgrad dieser Periode. Die Verstärkungen für eine gewünschte Stabilität kann die Desktop-Anwendung [berechnen](controller-design.md).
 
 ## Annahmen und Grenzen
 
