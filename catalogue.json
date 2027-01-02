@@ -17,7 +17,7 @@
     {"id": "mosfet-losses", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/losses/mod.rs"]},
     {"id": "igbt-diode-losses", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/losses/igbt.rs"]},
     {"id": "switching-energy", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/topology/commutation.rs", "jouleon-core/src/losses/turn_on.rs", "jouleon-core/src/losses/leakage.rs", "jouleon-core/src/losses/table.rs"]},
-    {"id": "losses-from-waveforms", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/losses.rs", "jouleon-core/src/circuit/electro_thermal.rs"]},
+    {"id": "losses-from-waveforms", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/losses.rs", "jouleon-core/src/circuit/electro_thermal.rs", "jouleon-core/src/losses/resistor.rs"]},
     {"id": "switching-edges", "category": "losses", "apps": ["desktop"], "code": ["jouleon-core/src/circuit/detailed/mod.rs", "jouleon-core/src/circuit/detailed/model.rs", "jouleon-core/src/circuit/detailed/double_pulse.rs"]},
     {"id": "output-capacitor", "category": "losses", "apps": ["desktop"], "code": ["jouleon-core/src/topology/filter.rs", "jouleon-core/src/passives/ripple.rs"]},
     {"id": "android-losses", "category": "losses", "apps": ["android"], "code": ["jouleon-android/rust/jouleon-android-core/src/sim.rs"]},
@@ -66,7 +66,7 @@
     {"id": "kernel-circuit", "category": "solver", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/switching.rs", "jouleon-core/src/circuit/electro_thermal.rs"]},
     {"id": "kernel-lu", "category": "solver", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/lu.rs", "jouleon-core/src/circuit/sparse.rs", "jouleon-core/src/circuit/step_map.rs"]},
     {"id": "kernel-field", "category": "solver", "apps": ["desktop"], "code": ["jouleon-fem2d/src/fe.rs", "jouleon-fem2d/src/magnetostatics.rs", "jouleon-fem2d/src/direct.rs", "jouleon-fem2d/src/sparse.rs"]},
-    {"id": "mission-lifetime", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/mission/mod.rs", "jouleon-core/src/mission/lifetime.rs"]},
+    {"id": "mission-lifetime", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/mission/mod.rs", "jouleon-core/src/mission/lifetime.rs", "jouleon-core/src/circuit/operating_points.rs"]},
     {"id": "optimizer", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/optimize/mod.rs"]},
     {"id": "surrogate", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-io/src/surrogate.rs"]},
     {"id": "measurement-chain", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/measurement.rs"]}

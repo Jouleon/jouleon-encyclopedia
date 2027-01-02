@@ -8,7 +8,7 @@ Die Sperrschichttemperaturen über einem Lastprofil, die verlorene Energie, Anza
 
 ## Wie gerechnet wird
 
-**Temperatur.** In jedem Zeitschritt werden die Verluste beim Arbeitspunkt des Profils und der aktuellen Sperrschichttemperatur berechnet und gelten für den Schritt. Das Wärmenetz wird dann exakt weitergerechnet, siehe [Temperaturverlauf](temperature-course.md).
+**Temperatur.** In jedem Zeitschritt werden die Verluste beim Arbeitspunkt des Profils und der aktuellen Sperrschichttemperatur berechnet und gelten für den Schritt. Eine eigene Schaltung wird je Arbeitspunkt einmal simuliert und neu, wenn sich eine Temperatur um 20 K oder ein temperaturabhängiger Widerstand um 2 % geändert hat. Das Wärmenetz wird dann exakt weitergerechnet, siehe [Temperaturverlauf](temperature-course.md).
 
 **Zyklen.** Das Rainflow-Verfahren zerlegt den Temperaturverlauf in ganze und halbe Zyklen mit einem Hub ΔT_j und einer mittleren Temperatur.
 

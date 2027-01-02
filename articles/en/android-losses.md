@@ -4,11 +4,11 @@
 
 ## What is calculated
 
-Conduction, switching and recovery loss of every MOSFET, switch and diode after a transient run, and the junction temperatures.
+Conduction, switching and recovery loss of every MOSFET, switch and diode after a transient run, the loss of every resistor that heats a thermal network, and the temperatures.
 
 ## How it is calculated
 
-The mean values are taken over whole switching periods in the second half of the run, so that the start does not count. The method is described in [losses from waveforms](losses-from-waveforms.md).
+The mean values are taken over whole switching periods in the second half of the run, so that the start does not count. If nothing switches, the period of the sine or pulse source counts; if it does not fit into the second half, the mean of the second half is taken. The method is described in [losses from waveforms](losses-from-waveforms.md).
 
 The Android app uses these fixed values, because its parts have only a few parameters:
 
@@ -22,6 +22,8 @@ E = E_ref · (I / 10 A) · (V / 48 V)
 ```
 
 The energies you enter therefore belong to 10 A and 48 V. E_rec does not depend on the temperature. The body diode of a MOSFET has the resistance R_on and no recovery loss.
+
+**Resistor.** The symbol for the losses of a part also takes a resistor. It feeds R · i² into its node, with a constant R. Its loss has a row of its own and does not count in the sum of the semiconductor losses.
 
 **Temperature.** Without thermal parts all losses are evaluated at the junction temperature you set. With a thermal network each device feeds its loss into its node, and losses and temperatures are repeated until they agree, see [junction temperature](junction-temperature.md).
 
@@ -38,6 +40,7 @@ A circuit of thermal parts only is calculated without any semiconductor, in the 
 - Without an ambient symbol the junction temperature you set is used as the ambient temperature of the thermal network.
 - On thermal runaway the app shows a warning and the losses at ambient temperature. If the thermal network cannot be solved for another reason, the losses at the junction temperature you set are shown.
 - If the circuit has not settled in the second half of the run, the losses are off. Choose a longer simulation time.
+- A name without a semiconductor or resistor in the circuit is an error at the symbol for the losses.
 - For your own temperature coefficients and data sheet tables use the desktop application.
 
 ## Sources

@@ -23,7 +23,7 @@ T_j,k = T_s + (R_jc,k + R_cs,k) · P_k(T_j,k)
 
 The calculation starts at ambient temperature, evaluates the losses, calculates new temperatures and starts again. It stops when the temperatures change by less than a small tolerance.
 
-If the iteration for a single device does not settle, for example because a loss falls steeply with the temperature, it is repeated with smaller steps. That does not change the solution. For the method see [solving non-linear equations](solver-newton.md).
+If the iteration for a single device does not settle, for example because a loss falls steeply with the temperature, it is repeated with smaller steps. That does not change the solution. The same happens in a circuit with a resistor whose resistance changes with the temperature. For the method see [solving non-linear equations](solver-newton.md).
 
 **Thermal runaway.** If the loss rises faster with the temperature than the heat sink can carry away, there is no stable temperature:
 
