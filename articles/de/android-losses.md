@@ -4,11 +4,11 @@
 
 ## Was berechnet wird
 
-Durchlass-, Schalt- und Sperrverzögerungsverlust jedes MOSFETs, Schalters und jeder Diode nach einem Zeitlauf sowie die Sperrschichttemperaturen.
+Durchlass-, Schalt- und Sperrverzögerungsverlust jedes MOSFETs, Schalters und jeder Diode nach einem Zeitlauf, der Verlust jedes Widerstands, der ein Wärmenetz heizt, sowie die Temperaturen.
 
 ## Wie gerechnet wird
 
-Gemittelt wird über ganze Schaltperioden in der zweiten Hälfte des Laufs, damit das Einschwingen nicht zählt. Den Weg beschreibt der Artikel [Verluste aus Zeitverläufen](losses-from-waveforms.md).
+Gemittelt wird über ganze Schaltperioden in der zweiten Hälfte des Laufs, damit das Einschwingen nicht zählt. Schaltet nichts, zählt die Periode der Sinus- oder Pulsquelle. Den Weg beschreibt der Artikel [Verluste aus Zeitverläufen](losses-from-waveforms.md).
 
 Die Android-App nutzt diese festen Werte, weil ihre Bauteile nur wenige Parameter haben:
 
@@ -22,6 +22,8 @@ E = E_ref · (I / 10 A) · (V / 48 V)
 ```
 
 Die eingegebenen Energien gehören also zu 10 A und 48 V. E_rec hängt nicht von der Temperatur ab. Die Body-Diode eines MOSFETs hat den Widerstand R_on und keinen Sperrverzögerungsverlust.
+
+**Widerstand.** Das Symbol für die Verluste eines Bauteils nimmt auch einen Widerstand an. Er speist R · i² in seinen Knoten ein, mit konstantem R. Sein Verlust hat eine eigene Zeile und zählt nicht zur Summe der Halbleiterverluste.
 
 **Temperatur.** Ohne thermische Bauteile gelten alle Verluste bei der eingestellten Sperrschichttemperatur. Mit einem Wärmenetz speist jedes Bauteil seinen Verlust in seinen Knoten ein, und Verluste und Temperaturen werden wiederholt, bis sie zusammenpassen, siehe [Sperrschichttemperatur](junction-temperature.md).
 
@@ -38,6 +40,7 @@ Eine Schaltung nur aus thermischen Bauteilen wird ganz ohne Halbleiter berechnet
 - Ohne Umgebungssymbol gilt die eingestellte Sperrschichttemperatur als Umgebungstemperatur des Wärmenetzes.
 - Bei thermischem Weglaufen zeigt die App eine Warnung und die Verluste bei Umgebungstemperatur. Lässt sich das Wärmenetz aus einem anderen Grund nicht lösen, erscheinen die Verluste bei der eingestellten Sperrschichttemperatur.
 - Ist die Schaltung in der zweiten Hälfte des Laufs nicht eingeschwungen, stimmen die Verluste nicht. Wähle eine längere Simulationszeit.
+- Ein Name ohne passenden Halbleiter oder Widerstand in der Schaltung ist ein Fehler am Symbol für die Verluste.
 - Eigene Temperaturkoeffizienten und Datenblatttabellen gibt es in der Desktop-Anwendung.
 
 ## Quellen

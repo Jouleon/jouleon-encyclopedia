@@ -17,7 +17,7 @@
     {"id": "mosfet-losses", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/losses/mod.rs"]},
     {"id": "igbt-diode-losses", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/losses/igbt.rs"]},
     {"id": "switching-energy", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/topology/commutation.rs", "jouleon-core/src/losses/turn_on.rs", "jouleon-core/src/losses/leakage.rs", "jouleon-core/src/losses/table.rs"]},
-    {"id": "losses-from-waveforms", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/losses.rs", "jouleon-core/src/circuit/electro_thermal.rs"]},
+    {"id": "losses-from-waveforms", "category": "losses", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/losses.rs", "jouleon-core/src/circuit/electro_thermal.rs", "jouleon-core/src/losses/resistor.rs"]},
     {"id": "switching-edges", "category": "losses", "apps": ["desktop"], "code": ["jouleon-core/src/circuit/detailed/mod.rs", "jouleon-core/src/circuit/detailed/model.rs", "jouleon-core/src/circuit/detailed/double_pulse.rs"]},
     {"id": "output-capacitor", "category": "losses", "apps": ["desktop"], "code": ["jouleon-core/src/topology/filter.rs", "jouleon-core/src/passives/ripple.rs"]},
     {"id": "android-losses", "category": "losses", "apps": ["android"], "code": ["jouleon-android/rust/jouleon-android-core/src/sim.rs"]},

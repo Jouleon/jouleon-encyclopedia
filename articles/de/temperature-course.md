@@ -4,11 +4,12 @@
 
 ## Was berechnet wird
 
-Die Sperrschichttemperaturen über der Zeit einer Simulation: die Welligkeit innerhalb einer Schalt- oder Netzperiode, die Erwärmung nach dem Einschalten und die Erwärmung eines Netzes ganz ohne Halbleiter.
+Die Sperrschichttemperaturen und die Temperaturen von Widerständen, die das Netz heizen, über der Zeit einer Simulation: die Welligkeit innerhalb einer Schalt- oder Netzperiode, die Erwärmung nach dem Einschalten und die Erwärmung eines Netzes ganz ohne Halbleiter.
 
 ## Wie gerechnet wird
 
 - In jedem Zeitschritt fließt der mittlere Durchlassverlust des Schritts in den Knoten des Bauteils.
+- Ein Widerstand speist R · ∫ i² dt des Schritts in seinen Knoten ein.
 - Jedes Schaltereignis bringt seine Energie in einem Augenblick ein. Ein Knoten mit der Wärmekapazität C steigt um ΔT = E/C.
 
 Für ein Glied der thermischen Impedanz und einen Schritt der Länge h ist die Temperaturerhöhung θ:
@@ -19,7 +20,7 @@ Für ein Glied der thermischen Impedanz und einen Schritt der Länge h ist die T
 
 Ein Netz mit mehreren Knoten wird in solche Glieder zerlegt. Bei konstanter Leistung im Schritt ist das Ergebnis für jede Schrittweite exakt.
 
-Einschaltwiderstand, Flussspannung und Schaltenergien werden in festen Abständen auf die aktuelle Temperatur gesetzt. Bei einer Schaltung im eingeschwungenen Zustand bleiben die Verläufe unverändert, und nur die Temperatur, die sich nach einer Periode wiederholt, wird berechnet.
+Einschaltwiderstand, Flussspannung, Schaltenergien und ein Widerstand mit Temperaturkoeffizient werden in festen Abständen auf die aktuelle Temperatur gesetzt. Bei einer Schaltung im eingeschwungenen Zustand bleiben die Verläufe unverändert, und nur die Temperatur, die sich nach einer Periode wiederholt, wird berechnet.
 
 Ein Netz, das nur Wärmequellen enthält, braucht keine Schaltung. Seine Erwärmungskurve wird direkt ab Umgebungstemperatur berechnet.
 
