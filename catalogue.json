@@ -66,7 +66,7 @@
     {"id": "kernel-circuit", "category": "solver", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/switching.rs", "jouleon-core/src/circuit/electro_thermal.rs"]},
     {"id": "kernel-lu", "category": "solver", "apps": ["desktop", "android"], "code": ["jouleon-core/src/circuit/lu.rs", "jouleon-core/src/circuit/sparse.rs", "jouleon-core/src/circuit/step_map.rs"]},
     {"id": "kernel-field", "category": "solver", "apps": ["desktop"], "code": ["jouleon-fem2d/src/fe.rs", "jouleon-fem2d/src/magnetostatics.rs", "jouleon-fem2d/src/direct.rs", "jouleon-fem2d/src/sparse.rs"]},
-    {"id": "mission-lifetime", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/mission/mod.rs", "jouleon-core/src/mission/lifetime.rs"]},
+    {"id": "mission-lifetime", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/mission/mod.rs", "jouleon-core/src/mission/lifetime.rs", "jouleon-core/src/circuit/operating_points.rs"]},
     {"id": "optimizer", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/optimize/mod.rs"]},
     {"id": "surrogate", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-io/src/surrogate.rs"]},
     {"id": "measurement-chain", "category": "evaluation", "apps": ["desktop"], "code": ["jouleon-core/src/measurement.rs"]}

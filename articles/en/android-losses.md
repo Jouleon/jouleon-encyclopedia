@@ -8,7 +8,7 @@ Conduction, switching and recovery loss of every MOSFET, switch and diode after 
 
 ## How it is calculated
 
-The mean values are taken over whole switching periods in the second half of the run, so that the start does not count. If nothing switches, the period of the sine or pulse source counts. The method is described in [losses from waveforms](losses-from-waveforms.md).
+The mean values are taken over whole switching periods in the second half of the run, so that the start does not count. If nothing switches, the period of the sine or pulse source counts; if it does not fit into the second half, the mean of the second half is taken. The method is described in [losses from waveforms](losses-from-waveforms.md).
 
 The Android app uses these fixed values, because its parts have only a few parameters:
 

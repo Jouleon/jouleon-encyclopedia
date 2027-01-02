@@ -8,7 +8,7 @@ The junction temperatures over a load profile, the energy lost, the number and s
 
 ## How it is calculated
 
-**Temperature.** In every time step the losses are calculated at the operating point of the profile and the present junction temperature, and are constant during the step. The thermal network is then advanced exactly, see [temperature over time](temperature-course.md).
+**Temperature.** In every time step the losses are calculated at the operating point of the profile and the present junction temperature, and are constant during the step. An own circuit is simulated once per operating point and again when a temperature has moved by 20 K or a temperature-dependent resistance by 2 %. The thermal network is then advanced exactly, see [temperature over time](temperature-course.md).
 
 **Cycles.** The rainflow method splits the temperature course into full and half cycles with a swing ΔT_j and a mean temperature.
 

@@ -8,7 +8,7 @@ Durchlass-, Schalt- und Sperrverzögerungsverlust jedes MOSFETs, Schalters und j
 
 ## Wie gerechnet wird
 
-Gemittelt wird über ganze Schaltperioden in der zweiten Hälfte des Laufs, damit das Einschwingen nicht zählt. Schaltet nichts, zählt die Periode der Sinus- oder Pulsquelle. Den Weg beschreibt der Artikel [Verluste aus Zeitverläufen](losses-from-waveforms.md).
+Gemittelt wird über ganze Schaltperioden in der zweiten Hälfte des Laufs, damit das Einschwingen nicht zählt. Schaltet nichts, zählt die Periode der Sinus- oder Pulsquelle; passt sie nicht in die zweite Hälfte, wird über die zweite Hälfte gemittelt. Den Weg beschreibt der Artikel [Verluste aus Zeitverläufen](losses-from-waveforms.md).
 
 Die Android-App nutzt diese festen Werte, weil ihre Bauteile nur wenige Parameter haben:
 
