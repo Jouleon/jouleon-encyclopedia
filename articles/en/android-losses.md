@@ -31,7 +31,8 @@ A circuit of thermal parts only is calculated without any semiconductor, in the 
 
 ## Assumptions and limits
 
-- The losses come from the first run with the on-state values you enter. The second run updates on-resistance and forward voltage once per switching period; the losses are not calculated again from it.
+- The losses come from the first run with the on-state values you enter. The second run updates on-resistance and forward voltage once per switching period, in long runs less often (at most 2000 times), and 200 times per run if nothing switches; the losses are not calculated again from it.
+- A junction without a heat capacity follows the start-up current at once and can look far hotter in the plot than in the steady state. If it leaves the range of the device model, the plot has no temperatures for the run and says so; voltages and currents then come from the first run. A heat capacity at the junction helps.
 - The heating curve keeps the losses of the steady state from the start. In reality they change with the temperature.
 - A device without a drawn path to ambient or to a fixed temperature gets 40 K/W to ambient. Draw the path to get a meaningful temperature.
 - Without an ambient symbol the junction temperature you set is used as the ambient temperature of the thermal network.

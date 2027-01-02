@@ -31,7 +31,8 @@ Eine Schaltung nur aus thermischen Bauteilen wird ganz ohne Halbleiter berechnet
 
 ## Annahmen und Grenzen
 
-- Die Verluste kommen aus dem ersten Lauf mit den eingegebenen Durchlasswerten. Der zweite Lauf passt Einschaltwiderstand und Flussspannung einmal je Schaltperiode an; die Verluste werden daraus nicht neu berechnet.
+- Die Verluste kommen aus dem ersten Lauf mit den eingegebenen Durchlasswerten. Der zweite Lauf passt Einschaltwiderstand und Flussspannung einmal je Schaltperiode an, in langen Läufen seltener (höchstens 2000-mal), und 200-mal je Lauf, wenn nichts schaltet; die Verluste werden daraus nicht neu berechnet.
+- Eine Sperrschicht ohne Wärmekapazität folgt dem Einschaltstrom sofort und kann im Plot viel heißer aussehen als im eingeschwungenen Zustand. Verlässt sie den Bereich des Bauteilmodells, hat der Plot keine Temperaturen für den Lauf und meldet das; Spannungen und Ströme stammen dann aus dem ersten Lauf. Eine Wärmekapazität an der Sperrschicht hilft.
 - Die Aufheizkurve rechnet von Anfang an mit den Verlusten des eingeschwungenen Zustands. In Wirklichkeit ändern sie sich mit der Temperatur.
 - Ein Bauteil ohne gezeichneten Weg zur Umgebung oder zu einer festen Temperatur bekommt 40 K/W zur Umgebung. Zeichne den Weg, damit die Temperatur aussagekräftig ist.
 - Ohne Umgebungssymbol gilt die eingestellte Sperrschichttemperatur als Umgebungstemperatur des Wärmenetzes.

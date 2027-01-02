@@ -33,7 +33,7 @@ R_th · dP/dT > 1
 
 Jouleon recognises this and reports it.
 
-In the simulated modes of the desktop application the circuit is simulated again at the new temperatures, because on-resistance and forward voltage act on the currents. The Android app keeps the waveforms.
+In the simulated modes of the desktop application the circuit is simulated again at the new temperatures, because on-resistance and forward voltage act on the currents. The Android app keeps the waveforms for the losses; only the curves in its plot are simulated again with the temperature.
 
 ## Assumptions and limits
 
