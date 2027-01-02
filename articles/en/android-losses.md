@@ -25,11 +25,14 @@ The energies you enter therefore belong to 10 A and 48 V. E_rec does not depend 
 
 **Temperature.** Without thermal parts all losses are evaluated at the junction temperature you set. With a thermal network each device feeds its loss into its node, and losses and temperatures are repeated until they agree, see [junction temperature](junction-temperature.md).
 
+**Temperatures in the plot.** With a thermal network the circuit is then simulated a second time, now with the [temperature over time](temperature-course.md). It starts at the temperatures of the steady state, because a heat sink needs minutes and the run lasts milliseconds. Voltages and currents in the plot come from this second run. "Heating" in the plot shows the way from ambient temperature to the steady state with constant mean losses, over five times the sum of the thermal time constants.
+
 A circuit of thermal parts only is calculated without any semiconductor, in the steady state or as a [heating curve](temperature-course.md).
 
 ## Assumptions and limits
 
-- The circuit is simulated once. The waveforms are not calculated again at the new temperature, only the losses are.
+- The losses come from the first run with the on-state values you enter. The second run updates on-resistance and forward voltage once per switching period; the losses are not calculated again from it.
+- The heating curve keeps the losses of the steady state from the start. In reality they change with the temperature.
 - A device without a drawn path to ambient or to a fixed temperature gets 40 K/W to ambient. Draw the path to get a meaningful temperature.
 - Without an ambient symbol the junction temperature you set is used as the ambient temperature of the thermal network.
 - On thermal runaway the app shows a warning and the losses at ambient temperature. If the thermal network cannot be solved for another reason, the losses at the junction temperature you set are shown.
