@@ -33,7 +33,7 @@ R_th · dP/dT > 1
 
 Jouleon erkennt das und meldet es.
 
-In den simulierten Modi der Desktop-Anwendung wird die Schaltung bei den neuen Temperaturen erneut simuliert, weil Einschaltwiderstand und Flussspannung auf die Ströme wirken. Die Android-App behält die Verläufe bei.
+In den simulierten Modi der Desktop-Anwendung wird die Schaltung bei den neuen Temperaturen erneut simuliert, weil Einschaltwiderstand und Flussspannung auf die Ströme wirken. Die Android-App behält die Verläufe für die Verluste bei; nur die Kurven in ihrem Plot werden mit der Temperatur neu simuliert.
 
 ## Annahmen und Grenzen
 

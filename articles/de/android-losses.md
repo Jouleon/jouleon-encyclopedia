@@ -25,11 +25,15 @@ Die eingegebenen Energien gehören also zu 10 A und 48 V. E_rec hängt nicht von
 
 **Temperatur.** Ohne thermische Bauteile gelten alle Verluste bei der eingestellten Sperrschichttemperatur. Mit einem Wärmenetz speist jedes Bauteil seinen Verlust in seinen Knoten ein, und Verluste und Temperaturen werden wiederholt, bis sie zusammenpassen, siehe [Sperrschichttemperatur](junction-temperature.md).
 
+**Temperaturen im Plot.** Mit einem Wärmenetz wird die Schaltung danach ein zweites Mal simuliert, jetzt mit dem [Temperaturverlauf](temperature-course.md). Sie startet bei den Temperaturen des eingeschwungenen Zustands, denn ein Kühlkörper braucht Minuten und der Lauf dauert Millisekunden. Spannungen und Ströme im Plot stammen aus diesem zweiten Lauf. „Aufheizung“ im Plot zeigt den Weg von der Umgebungstemperatur zum eingeschwungenen Zustand mit konstanten mittleren Verlusten, über die fünffache Summe der thermischen Zeitkonstanten.
+
 Eine Schaltung nur aus thermischen Bauteilen wird ganz ohne Halbleiter berechnet, im eingeschwungenen Zustand oder als [Erwärmungskurve](temperature-course.md).
 
 ## Annahmen und Grenzen
 
-- Die Schaltung wird einmal simuliert. Bei der neuen Temperatur werden nicht die Verläufe, sondern nur die Verluste neu berechnet.
+- Die Verluste kommen aus dem ersten Lauf mit den eingegebenen Durchlasswerten. Der zweite Lauf passt Einschaltwiderstand und Flussspannung einmal je Schaltperiode an, in langen Läufen seltener (höchstens 2000-mal), und 200-mal je Lauf, wenn nichts schaltet; die Verluste werden daraus nicht neu berechnet.
+- Eine Sperrschicht ohne Wärmekapazität folgt dem Einschaltstrom sofort und kann im Plot viel heißer aussehen als im eingeschwungenen Zustand. Verlässt sie den Bereich des Bauteilmodells, hat der Plot keine Temperaturen für den Lauf und meldet das; Spannungen und Ströme stammen dann aus dem ersten Lauf. Eine Wärmekapazität an der Sperrschicht hilft.
+- Die Aufheizkurve rechnet von Anfang an mit den Verlusten des eingeschwungenen Zustands. In Wirklichkeit ändern sie sich mit der Temperatur.
 - Ein Bauteil ohne gezeichneten Weg zur Umgebung oder zu einer festen Temperatur bekommt 40 K/W zur Umgebung. Zeichne den Weg, damit die Temperatur aussagekräftig ist.
 - Ohne Umgebungssymbol gilt die eingestellte Sperrschichttemperatur als Umgebungstemperatur des Wärmenetzes.
 - Bei thermischem Weglaufen zeigt die App eine Warnung und die Verluste bei Umgebungstemperatur. Lässt sich das Wärmenetz aus einem anderen Grund nicht lösen, erscheinen die Verluste bei der eingestellten Sperrschichttemperatur.
